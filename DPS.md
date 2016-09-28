@@ -1,4 +1,4 @@
-_The document is based on source code from DPS patcher by Marc de Falco_
+_The document is based on source code of DPS patcher by Marc de Falco_
 
 # DPS File Format
 
