@@ -103,3 +103,18 @@ D0 F9 15 00 00 FF 10
 ## Revision Log:
 
 13th July 1998. Initial Draft. Blackbag [Silo/Frac]
+
+
+***
+
+### Comments
+
+_File xPSapply.txt (http://n64.icequake.net/mirror/www.dextrose.com/files/n64/ips_tools/xpsapply-1.0.1.tar.gz) says:_
+
+    There is a little bug in the draft
+
+    wrong | BYTE 69-74 : Pad.
+          | BYTE 75-79 : Size of destination image.
+
+    fixed | BYTE 69-73 : Pad.
+          | BYTE 74-77 : Size of destination image.
