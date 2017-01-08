@@ -109,7 +109,7 @@ D0 F9 15 00 00 FF 10
 
 ### Comments
 
-_File xPSapply.txt (http://n64.icequake.net/mirror/www.dextrose.com/files/n64/ips_tools/xpsapply-1.0.1.tar.gz) says:_
+_From file xPSapply.txt (http://n64.icequake.net/mirror/www.dextrose.com/files/n64/ips_tools/xpsapply-1.0.1.tar.gz):_
 
     There is a little bug in the draft
 
