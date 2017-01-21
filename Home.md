@@ -2,5 +2,6 @@
 * [[APS (GBA)]]
 * [[APS (N64)]]
 * [[BPS]]
+* [[BPS (old doc)]]
 * [[DPS]]
 * [[UPS]]
