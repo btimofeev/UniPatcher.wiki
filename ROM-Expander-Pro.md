@@ -1,3 +1,5 @@
+_Text below is copied from application [ROM Expander Pro](https://dvdtranslations.eludevisibility.org/rom_expander_pro.html)_
+
 # How to Format the ROM Expander Pro.txt file
 
 Here's a sample file that shows all that can be done.  
