@@ -2,7 +2,10 @@ _Text below is copied from application [ROM Expander Pro](https://dvdtranslation
 
 # How to Format the ROM Expander Pro.txt file
 
-Here's a sample file that shows all that can be done.  
+Here's a sample file that shows all that can be done. 
+ 
+![Image](http://i.imgur.com/LK9KiVF.png)  
+
 Original ROM with NES header is shown in YELLOW.  
 Expanded (shrunk!) ROM with NES header is shown in WHITE.  
 Of course, this is NOT the real file, just an example for illustrative
